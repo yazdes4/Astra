@@ -57,14 +57,10 @@ English and Russian are available in the application settings. Restart Astra aft
 
 **Windows x64**
 
-**[Скачать актуальную версию / Download the latest release](https://github.com/yazdes4/Astra/releases/latest)**
-
-Выберите файл в разделе **Assets** на странице релиза. / Choose a file under **Assets** on the release page.
-
 | Файл / File | Как запустить / How to run |
 | --- | --- |
-| Установщик / Installer (`.exe`) | Запустите установщик. / Run the installer. |
-| Портативная версия / Portable (`.zip`) | Распакуйте архив и откройте `Astra.exe`. / Extract the archive and open `Astra.exe`. |
+| [Скачать установщик / Download installer](https://github.com/yazdes4/Astra/releases/download/untagged-ac0d5a066936e53cfdf0/Astra-Setup-2.1.1.exe) | Запустите установщик. / Run the installer. |
+| [Скачать портативную версию / Download portable](https://github.com/yazdes4/Astra/releases/download/untagged-ac0d5a066936e53cfdf0/Astra-Portable-2.1.1.zip) | Распакуйте архив и откройте `Astra.exe`. / Extract the archive and open `Astra.exe`. |
 
 [Все релизы / All releases](https://github.com/yazdes4/Astra/releases)
 
