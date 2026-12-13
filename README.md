@@ -1,71 +1,62 @@
-# Astra
+# Astra | Сложение и обработка астрофотографий
 
-Astra – настольная программа для сложения и обработки астрофотографий под Windows с удобным интерфейсом.
+В Astra можно совместить кадры по звёздам, сложить серию в один снимок и обработать его. Astra работает в Windows и Linux. В ней можно открыть FITS, XISF, TIFF и RAW с фотоаппаратов.
 
-Astra is Windows astrophotography stacking and processing software with a user-friendly interface.
+Astra is astrophotography software for Windows and Linux. Align and stack images by the stars, then process the result. Open FITS, XISF, TIFF and camera RAW files.
 
-## Возможности
+## Скачать Astra / Download Astra
 
-- Совмещение и сложение астрофотографий, отбраковка выбросов и Drizzle.
-- Удобный интерфейс с русским и английским языками.
-- Работа с FITS, XISF, TIFF и RAW-файлами фотоаппаратов.
-- Растяжение, кривые, коррекция фона и цветовые палитры.
-- Маски, отделение звёзд и ретушь.
-- Астрометрическое решение.
-- История обработки, контрольные точки и сохранение проектов.
-- Подключение GraXpert, StarNet, ASTAP и инструментов RC-Astro.
-- Дополнительное ускорение отдельных вычислений на NVIDIA GPU.
+[Последний релиз на GitHub / Latest release](https://github.com/yazdes4/Astra/releases/latest) · [Что нового в Astra 2.1.2 / Release notes](https://github.com/yazdes4/Astra/releases/tag/v2.1.2)
 
-## Features
+| Astra 2.1.2 | Как запустить / How to run |
+| --- | --- |
+| [Windows x64 · Установщик / Installer (.exe)](https://github.com/yazdes4/Astra/releases/download/v2.1.2/Astra-Setup-2.1.2.exe) | Запустите установщик. / Run the installer. |
+| [Windows x64 · Без установки / Portable (.zip)](https://github.com/yazdes4/Astra/releases/download/v2.1.2/Astra-Portable-2.1.2.zip) | Распакуйте архив и откройте `Astra.exe`. / Extract the archive and run `Astra.exe`. |
+| [Linux x64 · CPU (.tar.gz)](https://github.com/yazdes4/Astra/releases/download/v2.1.2/Astra-Linux-2.1.2.tar.gz) | Распакуйте архив и запустите `./Astra` из папки программы. / Extract the archive and run `./Astra` from the extracted folder. |
 
-- Astrophotography alignment and stacking, outlier rejection and Drizzle.
-- User-friendly interface in English and Russian.
-- Support for FITS, XISF, TIFF and camera RAW files.
-- Stretching, curves, background correction and color palettes.
-- Masks, star separation and retouching.
-- Astrometric plate solving.
-- Processing history, checkpoints and project saving.
-- Integration with GraXpert, StarNet, ASTAP and RC-Astro tools.
-- Optional NVIDIA GPU acceleration for selected operations.
+[Все версии / All releases](https://github.com/yazdes4/Astra/releases)
 
-![Astra с открытым стеком / Astra with an open stack](screenshots/stack-module.png)
+В портативную версию для Windows входят Python и основные зависимости. Внешние инструменты, ИИ-модели и CUDA устанавливаются отдельно. Для продуктов RC-Astro нужна лицензия. В Linux снимки обрабатывает процессор.
 
-## Установка и запуск
+The Windows portable build includes Python and core dependencies. External tools, AI models and CUDA are installed separately. RC-Astro products require a license. The Linux build uses the CPU for image processing.
 
-Для установки Astra скачайте установщик и следуйте его инструкциям. Для установки portable-версии распакуйте архив в удобную папку и запустите `Astra.exe`.
+![Модуль сложения астрофотографий в Astra / Astra image stacking module](screenshots/stack-module.png)
 
-Python и основные зависимости включены в portable-сборку. Внешние инструменты, ИИ-модели и CUDA устанавливаются отдельно. Для продуктов RC-Astro требуется соответствующая лицензия.
+## Что можно сделать в Astra
 
-## Installation and launch
+- Совместить и сложить кадры с отбраковкой выбросов, использовать Drizzle.
+- Проверить снимок на смаз, градиент фона, шум и пересветы в инструменте «Анализ кадра».
+- Выровнять фон, растянуть гистограмму, настроить кривые и подобрать цветовую палитру.
+- Отделить звёзды от фона, создать маску и отретушировать снимок.
+- Определить координаты снимка по звёздам с помощью астрометрического решения.
+- Проверить настройки на фрагменте снимка (`Ctrl+Shift+P`) и применить их ко всему кадру.
+- Сохранить проект с историей обработки и контрольными точками. При экспорте можно добавить рамку с параметрами съёмки.
+- Подключить GraXpert, StarNet, ASTAP и инструменты RC-Astro. В Windows часть вычислений можно ускорить на видеокарте NVIDIA.
 
-To install Astra, download the installer and follow its instructions. To install the portable version, extract the archive to a folder of your choice and run `Astra.exe`.
+## Astrophotography stacking and processing
 
-Python and the core dependencies are included in the portable build. External tools, AI models and CUDA are installed separately. RC-Astro products require the appropriate license.
+- Align and stack frames with outlier rejection and Drizzle.
+- Check for motion blur, background gradients, noise and clipping.
+- Correct the background, stretch the histogram, adjust curves and choose a color palette.
+- Separate stars from the background, create masks and retouch images.
+- Find sky coordinates with astrometric plate solving.
+- Preview settings on a selected area (`Ctrl+Shift+P`) before applying them to the entire image.
+- Save projects with processing history and checkpoints. Optionally add a border with capture details on export.
+- Connect GraXpert, StarNet, ASTAP and RC-Astro tools. Selected operations support NVIDIA GPU acceleration on Windows.
 
 ## Язык интерфейса / Interface language
 
-Русский и английский доступны в настройках программы. После изменения языка перезапустите Astra.
+Выберите язык в настройках и перезапустите Astra. В версии 2.1.2 к русскому и английскому добавились ещё девять языков.
 
-English and Russian are available in the application settings. Restart Astra after changing the language.
+Choose a language in Settings and restart Astra. Version 2.1.2 adds nine languages alongside Russian and English.
 
 ## Обратная связь / Feedback
 
 - Автор в Telegram / Contact: [@yazdes4](https://t.me/yazdes4)
 - Беседа сообщества / Community chat: [@astrochat123](https://t.me/astrochat123)
 
-## Скачать Astra / Download Astra
+## Запуск из исходников в Windows / Running from source on Windows
 
-**Windows x64**
-
-| Файл / File | Как запустить / How to run |
-| --- | --- |
-| [Скачать установщик / Download installer](https://github.com/yazdes4/Astra/releases/download/untagged-ac0d5a066936e53cfdf0/Astra-Setup-2.1.1.exe) | Запустите установщик. / Run the installer. |
-| [Скачать портативную версию / Download portable](https://github.com/yazdes4/Astra/releases/download/untagged-ac0d5a066936e53cfdf0/Astra-Portable-2.1.1.zip) | Распакуйте архив и откройте `Astra.exe`. / Extract the archive and open `Astra.exe`. |
-
-[Все релизы / All releases](https://github.com/yazdes4/Astra/releases)
-
-## Запуск исходного кода / Running from source
-
-Установите Python 3.12 x64, выполните scripts/install.bat, затем scripts/start.bat. Готовые установщик и portable доступны по ссылкам выше.
+Установите Python 3.12 x64, выполните scripts/install.bat, затем scripts/start.bat.
 
 Install Python 3.12 x64, run scripts/install.bat, then scripts/start.bat. Prebuilt installer and portable downloads are linked above.
