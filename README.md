@@ -59,9 +59,3 @@ Choose a language in Settings and restart Astra. Version 2.1.2 adds nine languag
 
 - Автор в Telegram / Contact: [@yazdes4](https://t.me/yazdes4)
 - Беседа сообщества / Community chat: [@astrochat123](https://t.me/astrochat123)
-
-## Запуск из исходников в Windows / Running from source on Windows
-
-Установите Python 3.12 x64, выполните scripts/install.bat, затем scripts/start.bat.
-
-Install Python 3.12 x64, run scripts/install.bat, then scripts/start.bat. Prebuilt installer and portable downloads are linked above.
