@@ -1,6 +1,11 @@
-# Astra | Сложение и обработка астрофотографий
+# Astra | Astrophotography Stacking & Processing
 
-В Astra можно совместить кадры по звёздам, сложить серию в один снимок и обработать его. Astra работает в Windows и Linux. В ней можно открыть FITS, XISF, TIFF и RAW с фотоаппаратов.
+<img src="assets/astra.png" alt="Astra" width="72"><br>
+<sub>by yazdes4</sub>
+
+## Сложение и обработка астрофотографий
+
+В **Astra by yazdes4** можно совместить кадры по звёздам, сложить серию в один снимок и обработать его. Astra работает в Windows и Linux. В ней можно открыть FITS, XISF, TIFF и RAW с фотоаппаратов.
 
 Astra is astrophotography software for Windows and Linux. Align and stack images by the stars, then process the result. Open FITS, XISF, TIFF and camera RAW files.
 
